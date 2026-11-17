@@ -1,4 +1,7 @@
 #!/bin/bash -e
+# reconfigure: no
+# reconfigure-title: TKLDev Secrets
+# reconfigure-description: Regenerate the HTTPS proxy certificate authority and certificate cache.
 
 # This script regenerates squid MITM proxy CA cert (to generate valid SSL/TLS
 # certs on the fly)
