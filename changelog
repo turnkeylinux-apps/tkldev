@@ -1,3 +1,30 @@
+turnkey-tkldev-19.1 (1) UNRELEASED; urgency=medium
+
+  * Refresh only security repositories when installing first-boot
+    security updates.
+
+ -- Liraz Siri <liraz@liraz.org>  Mon, 30 Nov 2026 18:46:23 +0800
+
+turnkey-tkldev-19.0.5 (1) turnkey; urgency=medium
+
+  * Manage Hub connections, test email and request a free HTTPS certificate directly in Webmin. The Backup and Migration module shows backup status.
+  * Confconsole now shows backup progress and restore details, brings together service settings and applies Hub DNS hostname changes.
+  * TKLBAM improves interrupted restore recovery and protects Hub connection state and container-managed network files. Eligible Hub-connected servers can enable daily backups.
+  * First boot collects the administrator email once, with setup options available again through reconfiguration. Supported password prompts can generate a password.
+  * SSH allows up to six authentication attempts. Images include current security updates, including Linux 6.12.118 on ISO and Hub images.
+
+ -- Liraz Siri <liraz@liraz.org>  Mon, 23 Nov 2026 19:38:47 +0800
+
+turnkey-tkldev-19.0.4 (1) turnkey; urgency=medium
+
+  * Obsolete kernels were removed from ISO and Hub images to save space.
+  * Commands such as sudo tklbam-backup work from a root shell.
+  * Webmin reads included SSH configuration files and saves changes to the effective file.
+  * Hub launches use SSH keys by default. You can enable password access during launch.
+  * Update TKLBAM to 1.5.7, preserving Docker-managed hosts files on restore.
+
+ -- Liraz Siri <liraz@liraz.org>  Fri, 20 Nov 2026 00:09:14 +0800
+
 turnkey-tkldev-19.0.3 (1) turnkey; urgency=medium
 
   * Connect app email, dynamic DNS and backup setup through the Hub helper.
