@@ -32,9 +32,11 @@ EOF
     systemctl daemon-reload
     # leverage firstboot script to configure TLS interception (DRY)
     /usr/lib/inithooks/firstboot.d/20regen-proxy-cert
-    # use squid for future apt caching; but change the name
-    # (otherwise it will be removed at end of build process)
-    mv /etc/apt/apt.conf.d/01proxy /etc/apt/apt.conf.d/00proxy
+    # Configure the installed system to use its own Squid cache.
+    cat > /etc/apt/apt.conf.d/00proxy <<EOF
+Acquire::http::Proxy "$FAB_HTTP_PROXY";
+Acquire::https::Proxy "$FAB_HTTPS_PROXY";
+EOF
 fi
 
 # create base directory structure
